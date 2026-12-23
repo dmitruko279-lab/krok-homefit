@@ -8,3 +8,5 @@
 
 ## Медіа
 Анімовані демонстрації та перші кадри (squat, push, calf, walk) — **OwnGym exercise library**, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Джерело: https://assets.owngym.app/developers/ та https://assets.owngym.app/. Відеопетлі не змінювалися; статичні JPG — перші кадри GIF для паузи та прев'ю. Демонстрація присідання показує варіант без стільця; під час виконання за планом використовуй стійкий стілець і неглибоку амплітуду. Ходьба використовується як візуальний орієнтир для легкої ходьби на місці. 
+
+Версія 3: два кола повноцінного тренування, підлога як стандарт та стіна як легший варіант; Bird Dog, сідничний місток, T-підйом рук. Медіа OwnGym, CC BY 4.0 (Push-up I4hDWkc, Bird Dog bird-dog, Glute Bridge glute-bridge, Prone T Raise prone-t-raise).
